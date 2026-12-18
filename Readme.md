@@ -51,11 +51,20 @@ Also, if you use `response_as_sensor` don't forget to set the `Response variable
 
 ## Installation
 
-To install these, you will need [HACS](https://www.hacs.xyz/).
+### Home Assistant 2026.11 and newer
 
+1. Go to **Settings → Marketplace** and click **Add from link**.
+2. Paste `https://github.com/Hypfer/hass-valetudo` and install it.
+3. Restart Home Assistant.
+
+### Home Assistant 2026.8 – 2026.10
+
+You will need [HACS](https://www.hacs.xyz/).
 In HACS, add a Custom repository of type Integration with the URL of this Repo.
 You will then be able to install this `custom_component`.
 
-After the install, go to the "Devices" section in Home Assistant, click "Add integration" and set up "Valetudo".
+### Setup
+
+After the install, go to **Settings → Devices & services**, click "Add integration" and set up "Valetudo".
 
 <img width="700" src="https://github.com/user-attachments/assets/8e8936e2-145c-4496-9b2b-4f35f83b0217" />
