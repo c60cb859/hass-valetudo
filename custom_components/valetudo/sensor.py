@@ -93,8 +93,9 @@ class ValetudoSensorManager:
 
     def _scan_existing_devices(self):
         dev_reg = dr.async_get(self.hass)
-        for device in dev_reg.devices.values():
-            if device.manufacturer == "Valetudo":
+        for item in list(dev_reg.devices):
+            device = item if isinstance(item, dr.DeviceEntry) else dev_reg.async_get(item)
+            if device and device.manufacturer == "Valetudo":
                 self._try_add_sensors(device.id)
 
     @callback
